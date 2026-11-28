@@ -4,7 +4,7 @@
 
   inputs = {
     # NixOS official package source, using the nixos-26.05 branch here
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
     # Secure boot support
     lanzaboote = {
@@ -14,7 +14,7 @@
 
     # Home Manager for user level configuration
     home-manager = {
-       url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.05";
       # The `follows` keyword in inputs is used for inheritance.
       # Here, `inputs.nixpkgs` of home-manager is kept consistent with
       # the `inputs.nixpkgs` of the current flake,
